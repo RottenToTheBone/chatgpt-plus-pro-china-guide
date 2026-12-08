@@ -18,9 +18,9 @@
 
 ---
 
-## 二、按你的高频痛点直达独立专题
+## 二、遇到具体问题？直接看对应指南
 
-| 常见场景 / 报错卡点 | 在线专题与交互工具 |
+| 你现在遇到的情况 | 对应教程 / 工具 |
 | :--- | :--- |
 | 确认自己的账号现在能不能开（排查苹果 72h 宽限期 / 非菲区限制） | [30 秒账号可开通自检器（首页）](https://aipayguide.com/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#eligibility-checker) |
 | 核对优惠码 `JY63M4` 生效，解决浏览器缓存没带码问题 | [ProdClub 优惠码 `JY63M4` 用法与排查](https://aipayguide.com/guides/prodclub-code/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
