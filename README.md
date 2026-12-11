@@ -27,6 +27,10 @@
 | 打开 `chatgpt.com/api/auth/session` 返回 `{}` 空括号或格式截断 | [Session 获取教程与纯本地格式预检器](https://aipayguide.com/guides/chatgpt-session/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | Plus 与 Pro 怎么选？「菲区」要挂菲律宾节点吗？直升 Pro 退差价 | [Plus vs Pro 选型与菲区退差价攻略](https://aipayguide.com/guides/plus-vs-pro/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 使用 Codex CLI / 桌面端触发强制手机短信验证怎么过 | [Codex 手机验证与美国 `+1` 接码指南](https://aipayguide.com/guides/codex-sms/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| ChatGPT 报错 `Something went wrong`、疑似降智或 Codex CLI 断连 | [ChatGPT 报错修复与 Codex CLI 配置](https://aipayguide.com/chatgpt/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| Claude 频繁秒封号、Claude Code 代理 403 或 5 小时额度撞墙 | [Claude 防封、Claude Code 与额度排错](https://aipayguide.com/claude/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| Gemini 提示「所在地区不受支持」、学生认证锁区或 AI Studio / CLI 403 | [Gemini 地区解锁、学生认证与 CLI 排错](https://aipayguide.com/gemini/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| 实时追踪 OpenAI、Claude、Gemini、Grok 一线模型动态与发布摘要 | [AI 热点新闻雷达（每 5 分钟同步）](https://aipayguide.com/news/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 代充会不会封号？掉订阅售后、未开通原路退款与公司报销开票 | [防封号、退款与企业开票避坑清单](https://aipayguide.com/guides/safety-and-faq/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 追踪 OpenAI Codex 付费额度重置与通道最新规则变动 | [更新日志与 Codex 重置雷达](https://aipayguide.com/changelog/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 
