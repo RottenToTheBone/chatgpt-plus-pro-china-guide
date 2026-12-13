@@ -1,4 +1,4 @@
-# 2026/2027 ChatGPT、Gemini、Claude 订阅充值与报错排查指南（全站 28 篇实测整理）
+# 2026/2027 ChatGPT、Gemini、Claude 订阅充值与报错排查指南（全站 29 篇实测整理）
 
 > 面向中文用户与开发者：帮国内用户解决用主流 AI 最常遇到的两件事——**自己的号怎么安全充会员**与**遇到网络 / 地区 / 支付 / CLI 报错怎么修**。  
 > **完整指南站（支持 `Ctrl K` 秒搜）**：[https://aipayguide.com](https://aipayguide.com/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) · **ChatGPT 专属优惠入口**：[ProdClub 优惠码 `JY63M4`](https://prodclub.ai/r/JY63M4)
@@ -20,7 +20,7 @@
 
 ---
 
-## 二、三大模型全站 28 篇核心导航
+## 二、三大模型全站 29 篇核心导航
 
 ### 1. ChatGPT 充值、工具与高频排错
 | 遇到的问题 | 对应指南 / 工具 |
@@ -28,7 +28,8 @@
 | 给自己账号开 Plus / Pro（支付宝开票 & USDT 智利区 6 步直充） | [ChatGPT 充值完整指南（含完整开通演示视频）](https://aipayguide.com/chatgpt/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 确认账号现在能不能开（排查苹果 72h 宽限期 / 非菲区限制） | [30 秒账号可开通自检器](https://aipayguide.com/chatgpt/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#eligibility-checker) |
 | 绑卡提示 `Your card has been declined` / 支付方式无法验证 | [ChatGPT 绑卡拒付排错与替代方案](https://aipayguide.com/chatgpt/payment-declined/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
-| 登录报 `Oops!`、App 提示检查日期时间、历史记录消失 | [ChatGPT 登录与手机 App 故障修复](https://aipayguide.com/chatgpt/login-and-app-errors/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| 已扣款仍显示免费版、登录报 `Oops!`、App 时间报错、历史记录消失 | [ChatGPT 登录与客户端故障修复](https://aipayguide.com/chatgpt/login-and-app-errors/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| 换手机 / 忘记验证器导致 OpenAI 2FA / MFA 无法登录 | [OpenAI 2FA / MFA 人工申诉找回指南](https://aipayguide.com/chatgpt/mfa-2fa-recovery/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 回复变笨降智、`Something went wrong`、`Unusual activity`、人机验证循环 | [ChatGPT 常见报错与降智修复](https://aipayguide.com/chatgpt/network-and-access-errors/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | OpenAI Codex CLI 代理配置、`Reconnecting` 断连（`--no-daemon`） | [Codex CLI 国内配置与断连修复](https://aipayguide.com/chatgpt/codex-cli-setup/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 登录 Codex 强制验证手机号（`Verify your phone number`） | [Codex 美国 `+1` 接码与订阅区别指南](https://aipayguide.com/guides/codex-sms/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
