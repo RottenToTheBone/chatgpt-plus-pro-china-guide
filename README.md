@@ -1,4 +1,4 @@
-# 2026/2027 ChatGPT、Gemini、Claude 订阅充值与报错排查指南（全站 27 篇实测整理）
+# 2026/2027 ChatGPT、Gemini、Claude 订阅充值与报错排查指南（全站 28 篇实测整理）
 
 > 面向中文用户与开发者：帮国内用户解决用主流 AI 最常遇到的两件事——**自己的号怎么安全充会员**与**遇到网络 / 地区 / 支付 / CLI 报错怎么修**。  
 > **完整指南站（支持 `Ctrl K` 秒搜）**：[https://aipayguide.com](https://aipayguide.com/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) · **ChatGPT 专属优惠入口**：[ProdClub 优惠码 `JY63M4`](https://prodclub.ai/r/JY63M4)
@@ -16,11 +16,11 @@
 
 - 完整 6 步图文 + 30 秒账号自检器 + 演示视频 → [ChatGPT Plus / Pro 国内充值完整指南](https://aipayguide.com/chatgpt/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
 - 详细费率与「自有号直充 vs 成品号 vs 合租号」区别 → [国内 4 种 ChatGPT 充值方式对比](https://aipayguide.com/guides/recharge-comparison/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
-- Gemini 订阅动态：**预计下周一左右先以 USDT 支付方式上线美区（US）正价代充小规模测试** → [查看 Gemini 通道预告与准备清单](https://aipayguide.com/gemini/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#gemini-usdt-preview)
+- **Gemini Pro / Ultra 美区正价原号直充已上线**：支持 **Gemini Pro / Ultra 5x / Ultra 20x** 三档（USDT 结算，暂不支持开票，需无生效订阅个人 Gmail 并完成 4 步旧付款资料清理）→ [查看 Gemini 充值完整指南与 4 步准备教程](https://aipayguide.com/gemini/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
 
 ---
 
-## 二、三大模型全站 27 篇核心导航
+## 二、三大模型全站 28 篇核心导航
 
 ### 1. ChatGPT 充值、工具与高频排错
 | 遇到的问题 | 对应指南 / 工具 |
@@ -45,9 +45,10 @@
 | 注册提示 `Unable to verify phone number`、收不到短信、+86/虚拟号被拒 | [Claude 注册手机验证失败排错](https://aipayguide.com/claude/phone-and-signup-errors/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 5 小时额度很快用完、对话超长省配额技巧、Pro vs Max 对比 | [省额度实操技巧与 Pro / Max 对比](https://aipayguide.com/claude/usage-limits-and-pro-max/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 
-### 3. Gemini 地区解锁、学生认证与报错码排错（[进入 Gemini 频道](https://aipayguide.com/gemini/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)）
+### 3. Gemini 充值、地区解锁与报错码排错（[进入 Gemini 频道](https://aipayguide.com/gemini/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)）
 | 遇到的问题 | 对应指南 |
 | :--- | :--- |
+| 开通 Gemini Pro / Ultra 5x / 20x（USDT 原号直充、4 步清旧付款资料与插件导 Cookie） | [Gemini Pro / Ultra 国内充值完整指南](https://aipayguide.com/gemini/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | Gemini / Antigravity 提示「所在地区不受支持」、Chrome 国家锁 | [地区不受支持 5 层排查与 Google 账号改区](https://aipayguide.com/gemini/region-not-supported/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | Google AI Pro / Ultra 订阅锁区、SheerID 学生认证失败与家庭组冲突 | [AI Pro 订阅与 SheerID / 家庭组排查](https://aipayguide.com/gemini/ai-pro-and-student-guide/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | Google AI Studio / Gemini CLI 报 `403`、OAuth 冲突与终端代理 | [AI Studio 与 Gemini CLI 排错指南](https://aipayguide.com/gemini/gemini-cli-and-ai-studio/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
