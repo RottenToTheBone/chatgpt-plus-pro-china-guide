@@ -12,11 +12,11 @@
 | **海外实体信用卡** | 有香港 / 美国等外币实体卡 | Plus / Pro | 仅英文收据 | 已有外币卡用户首选 |
 | **美区 Apple 礼品卡** | 需美区 Apple ID + iOS 设备 | Plus（不建议大额 Pro） | 不支持 | 谨防非官方低价「黑卡/黑充」致 Apple ID 永久封禁；到期有 **72h 宽限期** 锁单 |
 | **第三方虚拟信用卡** | KYC + 开卡费 + 3–5% 手续费 | 波动大 | 不支持 | Stripe 拒付率高，卡片停服风险偏高 |
-| **ProdClub 自有号直充（码 `JY63M4`）** | 支付宝 / USDT，约 2 分钟自助 | **Plus / Pro（10x·20x·50x）** | **支付宝带标支持（+5% 税点）** | 直充本人账号、不交密码、仅订单页提交一次 Session；**USDT 支持 BEP20 / Polygon / TRC20，免费号选智利区更优惠，已有菲区 Plus 升 Pro 须选菲区（USDT 暂不支持开票）** |
+| **ProdClub 自有号直充** | 支付宝 / USDT，约 2 分钟自助 | **Plus / Pro（10x·20x·50x）** | **支付宝带标支持（+5% 税点）** | 直充本人账号、不交密码、仅订单页提交一次 Session；**USDT 支持 BEP20 / Polygon / TRC20，免费号选智利区更优惠，已有菲区 Plus 升 Pro 须选菲区（USDT 暂不支持开票）** |
 
 - 完整 6 步图文 + 30 秒账号自检器 + 演示视频 → [ChatGPT Plus / Pro 国内充值完整指南](https://aipayguide.com/chatgpt/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
 - 详细费率与「自有号直充 vs 成品号 vs 合租号」区别 → [国内 4 种 ChatGPT 充值方式对比](https://aipayguide.com/guides/recharge-comparison/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
-- **Gemini Pro / Ultra 美区正价原号直充已上线**：支持 **Gemini Pro / Ultra 5x / Ultra 20x** 三档（USDT 结算，暂不支持开票，需无生效订阅个人 Gmail 并完成 4 步旧付款资料清理）→ [查看 Gemini 充值完整指南与 4 步准备教程](https://aipayguide.com/gemini/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
+- **Gemini Pro / Ultra 美区信用卡原价直充已上线**：走美区正规信用卡原价结算（规避市面低价 iOS 黑卡礼品卡与弃子 Apple ID 掉订阅风险），支持 **Pro / Ultra 5x / Ultra 20x** 三档 USDT 结算（暂不支持开票，需无生效订阅个人 Gmail 并完成 4 步旧付款资料清理）→ [查看 Gemini 充值完整指南与 4 步准备教程](https://aipayguide.com/gemini/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
 
 ---
 
@@ -64,7 +64,7 @@
 ## 三、ChatGPT 自有号直充 6 步简明流程
 
 1. **自检资格**：确认个人独立账号（非 Team/企业号），且不在苹果内购 72 小时宽限期内。
-2. **带码进入**：打开专属入口 [https://prodclub.ai/r/JY63M4](https://prodclub.ai/r/JY63M4)，核对优惠码 `JY63M4`、质保天数与开票标记，选择 Plus 或 Pro 档位。
+2. **进入报价页**：打开 [ProdClub 专属入口](https://prodclub.ai/r/JY63M4)（自动带入优惠），核对质保天数与开票标记，选择 Plus 或 Pro 档位。
 3. **填写邮箱**：填入常用邮箱用于留存订单号及后续售后/开票核验。
 4. **扫码 / USDT 结算**：需要国内发票请选带标报价走 **支付宝**（+5% 税点）；不需要开票可选 **USDT**（BEP20 / Polygon / TRC20，免费号选智利区更优惠，已有菲区 Plus 升 Pro 须选菲区）。
 5. **粘贴 Session**：核实订单页地址与隐私说明后，在同一浏览器登录 ChatGPT 并打开 `https://chatgpt.com/api/auth/session`，全选复制整页 JSON 粘贴至订单页（**无需账号密码**）。
