@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://aipayguide.com/?utm_source=github&utm_medium=referral&utm_campaign=public_guide">
+    <img src="./assets/banner.svg" alt="ChatGPT · Gemini · Claude 国内订阅与排错手册 — aipayguide.com" width="100%" />
+  </a>
+</p>
+
 # ChatGPT、Gemini、Claude 国内订阅与排错手册
 
 这里同步维护 [aipayguide.com](https://aipayguide.com/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) 的目录索引。平时用 ChatGPT、Claude、Gemini 踩过的坑，以及自己账号怎么稳妥开会员，都按问题归类整理在这里，省得每次翻聊天记录和过时帖子。
