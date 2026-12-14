@@ -20,7 +20,7 @@
 | 方式 | 门槛 | 适用档位 | 国内发票 | 需要注意 |
 | :--- | :--- | :--- | :--- | :--- |
 | **海外实体信用卡** | 有香港 / 美国等外币卡 | Plus / Pro | 仅英文收据 | 已有外币卡直接官网绑卡最省事 |
-| **美区 Apple 礼品卡** | 美区 Apple ID + iOS 设备 | 仅建议 Plus | 不支持 | 别买第三方低价黑卡/黑充（容易封 Apple ID）；到期有 **72 小时宽限期**，期间换渠道会锁单 |
+| **美区 Apple 礼品卡** | 美区 Apple ID + iOS 设备 | 仅建议 Plus | 不支持 | 2026 年 12 月起苹果暂停 B2B 渠道，支付宝/微信 Pockyt Shop 普遍缺货下架（[看断供替代方案](https://aipayguide.com/guides/apple-gift-card-outage/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)）；别碰闲鱼高溢价或低价黑卡；到期有 **72 小时宽限期** |
 | **第三方虚拟信用卡** | KYC + 开卡费 + 3–5% 损耗 | 不稳定 | 不支持 | Stripe 拒付率高，卡段和平台变动频 |
 | **ProdClub 自有号直充** | 支付宝 / USDT，约 2 分钟 | **Plus / Pro（10x·20x·50x）** | **支付宝带标支持（+5% 税点）** | 直充本人号、不交密码，仅在订单页提交一次 Session；USDT 支持 BEP20 / Polygon / TRC20，免费号选智利区更划算，已有菲区 Plus 升 Pro 须选菲区，暂不支持开票 |
 
@@ -41,6 +41,7 @@
 | 遇到什么情况 | 直接看这篇 |
 | :--- | :--- |
 | 给自己账号开 Plus / Pro（含演示视频） | [ChatGPT 充值完整指南](https://aipayguide.com/chatgpt/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| 支付宝 / Pockyt Shop 美区苹果礼品卡买不到、缺货下架怎么续费 | [苹果礼品卡断供替代方案（含 iOS 72h 宽限期）](https://aipayguide.com/guides/apple-gift-card-outage/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 不确定当前账号能不能充（苹果 72h 宽限期 / 菲区规则） | [30 秒账号可开通自检器](https://aipayguide.com/chatgpt/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#eligibility-checker) |
 | Session 返回 `{}`、粘贴报错，或一直提示 Session 失效 | [Session 排错、2FA 开启图文与离线预检器](https://aipayguide.com/guides/chatgpt-session/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 换手机或忘了验证器，OpenAI 2FA / MFA 登不上去 | [2FA / MFA 丢失申诉材料与客服话术](https://aipayguide.com/chatgpt/mfa-2fa-recovery/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
