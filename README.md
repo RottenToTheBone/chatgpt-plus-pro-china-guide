@@ -41,7 +41,7 @@
 | 遇到什么情况 | 直接看这篇 |
 | :--- | :--- |
 | 给自己账号开 Plus / Pro（含演示视频） | [ChatGPT 充值完整指南](https://aipayguide.com/chatgpt/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
-| 支付宝 / Pockyt Shop 美区苹果礼品卡买不到、缺货下架怎么续费 | [苹果礼品卡断供替代方案（含 iOS 72h 宽限期）](https://aipayguide.com/guides/apple-gift-card-outage/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| 支付宝 / Pockyt Shop 美区苹果礼品卡买不到、Apple Pay 双币卡账单地址拒付或砍单 | [苹果礼品卡断供替代与双币卡 5 大踩坑解法](https://aipayguide.com/guides/apple-gift-card-outage/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 不确定当前账号能不能充（苹果 72h 宽限期 / 菲区规则） | [30 秒账号可开通自检器](https://aipayguide.com/chatgpt/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#eligibility-checker) |
 | Session 返回 `{}`、粘贴报错，或一直提示 Session 失效 | [Session 排错、2FA 开启图文与离线预检器](https://aipayguide.com/guides/chatgpt-session/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 换手机或忘了验证器，OpenAI 2FA / MFA 登不上去 | [2FA / MFA 丢失申诉材料与客服话术](https://aipayguide.com/chatgpt/mfa-2fa-recovery/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
@@ -57,7 +57,7 @@
 
 | 遇到什么情况 | 直接看这篇 |
 | :--- | :--- |
-| 刚注册或刚充完就秒封号、IPv6 泄漏、换号清缓存 | [Claude 防封清单、清理残留与申诉退款](https://aipayguide.com/claude/account-ban-and-risk/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| 刚注册或刚充完就秒封号、12 月安卓新版检测预警（WAPI / Widevine / tun0）、换号清缓存 | [Claude 防封清单、安卓新版预警与申诉退款](https://aipayguide.com/claude/account-ban-and-risk/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | Claude Code 终端不走代理、报 `403`、WSL2 / SSH 回调超时 | [Claude Code CLI 代理与 403 排错](https://aipayguide.com/claude/claude-code-setup/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 终端或 API 报 `529 Overloaded`、`Prompt is too long`、OAuth 登录循环 | [529 过载、上下文超限与 OAuth 修复](https://aipayguide.com/claude/api-529-and-context-errors/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 注册提示 `Unable to verify phone number` 或收不到短信 | [注册手机验证失败排查](https://aipayguide.com/claude/phone-and-signup-errors/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
