@@ -1,15 +1,27 @@
 <p align="center">
   <a href="https://aipayguide.com/?utm_source=github&utm_medium=referral&utm_campaign=public_guide">
-    <img src="./assets/banner.svg" alt="ChatGPT · Gemini · Claude 国内订阅与排错手册 — aipayguide.com" width="100%" />
+    <img src="./assets/banner.svg" alt="AI 驯服手册 — ChatGPT · Claude · Gemini 选型、上手、额度与排错 — aipayguide.com" width="100%" />
   </a>
 </p>
 
-# ChatGPT、Gemini、Claude 国内订阅与排错手册
+# AI 驯服手册｜ChatGPT、Claude、Gemini 选型、上手与国内订阅排错
 
-这里同步维护 [aipayguide.com](https://aipayguide.com/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) 的目录索引。平时用 ChatGPT、Claude、Gemini 踩过的坑，以及自己账号怎么稳妥开会员，都按问题归类整理在这里，省得每次翻聊天记录和过时帖子。
+这里同步维护 **[AI 驯服手册（aipayguide.com）](https://aipayguide.com/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)** 的公开目录索引（由 [努力驯服AI的猫](https://www.youtube.com/@TamingAICat) 持续整理维护）。平时用 ChatGPT、Claude、Gemini 怎么挑、额度怎么算、自己账号怎么稳妥开会员，以及踩过的各种报错坑，都按场景归类在这里，省得每次翻聊天记录和过时帖子。
 
 - **完整指南站**（支持 `Ctrl K` 站内搜报错）：[https://aipayguide.com](https://aipayguide.com/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
-- **订阅开通入口**：[ProdClub 自助下单页](https://prodclub.ai/r/JY63M4)（支持 ChatGPT Plus / Pro 与 Gemini Pro / Ultra）
+- **订阅开通入口**：[ProdClub 自助下单页](https://prodclub.ai/r/JY63M4)（支持 ChatGPT Plus / Pro 与 Gemini Pro / Ultra，均已支持支付宝与 USDT）
+
+---
+
+## 刚上手先看这 5 篇实用指南
+
+| 想解决什么问题 | 直接看这篇 |
+| :--- | :--- |
+| 第一次买 AI 会员，不知道 ChatGPT、Claude、Gemini 选哪家 | [30 秒看懂三家怎么选](https://aipayguide.com/guides/choose-ai/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| 对比三家 $20–$500 档位额度值不值、加速模式怎么扣额 | [三大 AI 订阅额度与倍率速查（2026.12）](https://aipayguide.com/guides/ai-quota-benchmark/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| 刚更的 GPT-6.3 Astra 强在哪、额度和 Fast/Ultrafast 怎么用省钱 | [GPT-6.3 Astra 上手与额度实测](https://aipayguide.com/chatgpt/gpt-6-3-astra-guide/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| 刚开好 ChatGPT，第一周怎么用 Projects、文档表格和分析 | [ChatGPT 新手入门与开通后第一周](https://aipayguide.com/chatgpt/beginner-and-first-week/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| 用 Gemini 和 Claude 读长 PDF、写长文、搭省心工作流 | [Gemini + Claude 长文档与高效工作流](https://aipayguide.com/guides/gemini-claude-docs-workflow/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 
 ---
 
@@ -27,9 +39,9 @@
 - 看 6 步图文、30 秒账号自检器和开通演示视频：[ChatGPT 充值完整指南](https://aipayguide.com/chatgpt/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
 - 对比「自有号直充 vs 成品号 vs 合租号」区别：[4 种国内充值方式对比](https://aipayguide.com/guides/recharge-comparison/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
 
-### Gemini Pro / Ultra 开通说明
+### Gemini Pro / Ultra 开通说明（新增支付宝支持）
 
-- 目前已支持 **Gemini Pro、Ultra 5x、Ultra 20x** 三档，走**美区正规信用卡原价直充**（USDT 结算，暂不支持开票），可以避开市面上便宜 7–8 折的 iOS 黑卡礼品卡和一次性弃子 Apple ID 掉订阅风险。
+- 目前已支持 **Gemini Pro、Ultra 5x、Ultra 20x** 三档，走**美区正规信用卡原价直充**，现已同时支持**支付宝**与 **USDT（BEP20 / Polygon / TRC20）** 结算（USDT 暂不支持开票，实付金额与开票/售后条款以平台下单页为准），可以避开市面上便宜 7–8 折的 iOS 黑卡礼品卡和一次性弃子 Apple ID 掉订阅风险。
 - 下单前需使用无生效订阅的个人 Gmail，并先清理旧付款资料与验证偏好 → [Gemini 充值指南与 4 步准备教程](https://aipayguide.com/gemini/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)（附 [为什么选美区信用卡原价](https://aipayguide.com/gemini/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#why-us-card)）
 
 ---
@@ -67,7 +79,7 @@
 
 | 遇到什么情况 | 直接看这篇 |
 | :--- | :--- |
-| 开通 Gemini Pro / Ultra 5x / 20x（4 步清理资料 + 插件取 Cookie） | [Gemini Pro / Ultra 充值完整指南](https://aipayguide.com/gemini/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| 开通 Gemini Pro / Ultra 5x / 20x（支付宝 / USDT + 4 步清理资料） | [Gemini Pro / Ultra 充值完整指南](https://aipayguide.com/gemini/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | Gemini / Antigravity 提示「所在地区不受支持」、Chrome 国家锁 | [地区不受支持排查与 Google 账号改区](https://aipayguide.com/gemini/region-not-supported/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | Google AI Pro 订阅锁区、SheerID 学生认证失败、家庭组冲突 | [AI Pro 订阅与 SheerID / 家庭组排查](https://aipayguide.com/gemini/ai-pro-and-student-guide/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | AI Studio / Gemini CLI 报 `403`、OAuth 冲突、终端不走代理 | [AI Studio 与 Gemini CLI 排错](https://aipayguide.com/gemini/gemini-cli-and-ai-studio/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
@@ -77,6 +89,7 @@
 ### 其他页面
 
 - [AI 热点雷达](https://aipayguide.com/news/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)：聚合 OpenAI / Claude / Gemini / Grok 近期更新与动态
+- [订阅与额度变更台账 RSS](https://aipayguide.com/changes.xml)：持续追踪影响国内用户续费与额度的重大变化
 - [更新日志](https://aipayguide.com/changelog/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)：记录充值通道变动与 Codex 额度重置时间
 
 ---
