@@ -13,6 +13,16 @@
 
 ---
 
+## 纯本地免费小工具（免登录、数据绝不上传）
+
+| 工具 | 能帮你干什么 |
+| :--- | :--- |
+| **[2026 AI 年度账单 + 眼镜猫人格海报 & `.ics` 续费日历](https://aipayguide.com/tools/ai-bill-2026/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)** | 勾选今年订过的 AI 会员（支持 USD/CNY 混填与自动参考汇率），10 秒算出年度总账与吃灰浪费；自带 **6 档眼镜猫人格插画**、**3 套 3:4 高清海报**（默认严格脱敏不漏金额）、「砍一刀」省钱模拟及提前 3 天 `.ics` 续费日历导出 |
+| **[AI 订阅体检与劝退器（30 秒四档自测）](https://aipayguide.com/guides/choose-ai/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#subscription-checkup)** | 根据实际使用场景给出「适合开通 / 暂缓核对 / 不建议花钱劝退 / 已有权益先排查」四档明确结论，轻度体验或刚遇到登录报错直接帮你省下冤枉钱 |
+| **[OpenAI 2FA / MFA 中英双语申诉信生成器](https://aipayguide.com/chatgpt/mfa-2fa-recovery/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#mfa-letter-generator)** | 纯浏览器本地拼接发给 `help.openai.com` 的双语 / 英文 / 中文工单，支持一键复制主题行与 `.txt` 备份，自动拦截误粘贴的完整卡号与 CVV |
+
+---
+
 ## 刚上手先看这 5 篇实用指南
 
 | 想解决什么问题 | 直接看这篇 |
@@ -56,7 +66,7 @@
 | 支付宝 / Pockyt Shop 美区苹果礼品卡买不到、Apple Pay 双币卡账单地址拒付或砍单 | [苹果礼品卡断供替代与双币卡 5 大踩坑解法](https://aipayguide.com/guides/apple-gift-card-outage/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 不确定当前账号能不能充（苹果 72h 宽限期 / 菲区规则） | [30 秒账号可开通自检器](https://aipayguide.com/chatgpt/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#eligibility-checker) |
 | Session 返回 `{}`、粘贴报错，或一直提示 Session 失效 | [Session 排错、2FA 开启图文与离线预检器](https://aipayguide.com/guides/chatgpt-session/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
-| 换手机或忘了验证器，OpenAI 2FA / MFA 登不上去 | [2FA / MFA 丢失申诉材料与客服话术](https://aipayguide.com/chatgpt/mfa-2fa-recovery/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| 换手机或忘了验证器，OpenAI 2FA / MFA 登不上去 | [2FA / MFA 丢失申诉指南 + 纯本地双语申诉信生成器](https://aipayguide.com/chatgpt/mfa-2fa-recovery/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#mfa-letter-generator) |
 | 已经扣款但账号仍显示免费版、登录报 `Oops!` 或历史记录不见 | [已扣款仍显示免费版与登录排错](https://aipayguide.com/chatgpt/login-and-app-errors/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 绑卡提示 `Your card has been declined` / 无法验证支付方式 | [Stripe 绑卡拒付原因与替代方案](https://aipayguide.com/chatgpt/payment-declined/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 回复突然变笨降智、`Something went wrong`、人机验证死循环 | [降智与常见访问报错修复](https://aipayguide.com/chatgpt/network-and-access-errors/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
