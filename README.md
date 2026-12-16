@@ -6,7 +6,7 @@
 
 # AI 驯服手册｜ChatGPT、Claude、Gemini 选型、上手与国内订阅排错
 
-这里同步维护 **[AI 驯服手册（aipayguide.com）](https://aipayguide.com/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)** 的公开目录索引（由 [努力驯服AI的猫](https://www.youtube.com/@TamingAICat) 持续整理维护）。平时用 ChatGPT、Claude、Gemini 怎么挑、额度怎么算、自己账号怎么稳妥开会员，以及踩过的各种报错坑，都按场景归类在这里，省得每次翻聊天记录和过时帖子。
+这里同步维护 **[AI 驯服手册（aipayguide.com）](https://aipayguide.com/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)** 的公开目录索引（由「努力驯服AI的猫」持续整理维护）。平时用 ChatGPT、Claude、Gemini 怎么挑、额度怎么算、自己账号怎么稳妥开会员，以及踩过的各种报错坑，都按场景归类在这里，省得每次翻聊天记录和过时帖子。
 
 - **完整指南站**（支持 `Ctrl K` 站内搜报错）：[https://aipayguide.com](https://aipayguide.com/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
 - **订阅开通入口**：[ProdClub 自助下单页](https://prodclub.ai/r/JY63M4)（支持 ChatGPT Plus / Pro 与 Gemini Pro / Ultra，均已支持支付宝与 USDT）
