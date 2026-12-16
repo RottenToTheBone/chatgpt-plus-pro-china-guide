@@ -60,7 +60,7 @@
 | 已经扣款但账号仍显示免费版、登录报 `Oops!` 或历史记录不见 | [已扣款仍显示免费版与登录排错](https://aipayguide.com/chatgpt/login-and-app-errors/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 绑卡提示 `Your card has been declined` / 无法验证支付方式 | [Stripe 绑卡拒付原因与替代方案](https://aipayguide.com/chatgpt/payment-declined/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 回复突然变笨降智、`Something went wrong`、人机验证死循环 | [降智与常见访问报错修复](https://aipayguide.com/chatgpt/network-and-access-errors/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
-| Codex CLI 反复 `Reconnecting`、不走代理或配额撞墙 | [Codex CLI 国内配置与断连修复](https://aipayguide.com/chatgpt/codex-cli-setup/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| Codex 桌面版 / CLI 反复 `Reconnecting 1/5` 或提示 `Selected model is at capacity` | [Codex 一键修复提示词（Reconnecting 1/5 + 模型满载自动重试）](https://aipayguide.com/chatgpt/codex-cli-setup/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | Codex 登录要求验证手机号（`Verify your phone number`） | [Codex 美国 `+1` 接码步骤](https://aipayguide.com/guides/codex-sms/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | Plus 和 Pro 怎么选、菲区 Plus 直升 Pro 退差价 | [Plus vs Pro 对比与退差价说明](https://aipayguide.com/guides/plus-vs-pro/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 核对优惠码 `JY63M4` 是否生效、防封规则与 5% 税点开票 | [优惠码排查](https://aipayguide.com/guides/prodclub-code/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) · [安全、售后与开票说明](https://aipayguide.com/guides/safety-and-faq/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
