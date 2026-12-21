@@ -8,7 +8,8 @@
 
 这里同步维护 **[AI 驯服手册（aipayguide.com）](https://aipayguide.com/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)** 的公开目录索引（由「努力驯服AI的猫」持续整理维护）。平时用 ChatGPT、Claude、Gemini 怎么挑、额度怎么算、自己账号怎么稳妥开会员，以及踩过的各种报错坑，都按场景归类在这里，省得每次翻聊天记录和过时帖子。
 
-- **完整指南站**（支持 `Ctrl K` 站内搜报错）：[https://aipayguide.com](https://aipayguide.com/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
+- **完整指南站**（支持 `Ctrl K` 站内搜报错，共 39 篇规范页）：[https://aipayguide.com](https://aipayguide.com/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
+- **纯本地小工具箱**（4 款免登录零上传工具总览）：[https://aipayguide.com/tools/](https://aipayguide.com/tools/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
 - **订阅开通入口**：[ProdClub 自助下单页](https://prodclub.ai/r/JY63M4)（支持 ChatGPT Plus / Pro 与 Gemini Pro / Ultra，均已支持支付宝与 USDT）
 
 ---
@@ -18,7 +19,8 @@
 | 工具 | 能帮你干什么 |
 | :--- | :--- |
 | **[2026 AI 年度账单 + 眼镜猫人格海报 & `.ics` 续费日历](https://aipayguide.com/tools/ai-bill-2026/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)** | 勾选今年订过的 AI 会员（支持 USD/CNY 混填与自动参考汇率），10 秒算出年度总账与吃灰浪费；自带 **6 档眼镜猫人格插画**、**3 套 3:4 高清海报**（默认严格脱敏不漏金额）、「砍一刀」省钱模拟及提前 3 天 `.ics` 续费日历导出 |
-| **[AI 订阅体检与劝退器（30 秒四档自测）](https://aipayguide.com/guides/choose-ai/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#subscription-checkup)** | 根据实际使用场景给出「适合开通 / 暂缓核对 / 不建议花钱劝退 / 已有权益先排查」四档明确结论，轻度体验或刚遇到登录报错直接帮你省下冤枉钱 |
+| **[30 秒 AI 订阅体检与劝退器（独立工具页）](https://aipayguide.com/tools/subscription-checkup/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)** | 回答 5 题直接给出「适合开通 / 暂缓核对 / 不建议花钱劝退 / 已有权益先排查」四档结论，轻度体验或刚遇到登录报错先帮省钱 |
+| **[AI 额度与加速消耗计算器（纯本地离线）](https://aipayguide.com/guides/ai-quota-benchmark/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#quota-calc)** | 按 ChatGPT / Gemini / Claude 2×–8× 加速倍率正反向算清剩余工作量与预算内可选档位，含 2026.12 全线套餐倍率速查 |
 | **[OpenAI 2FA / MFA 中英双语申诉信生成器](https://aipayguide.com/chatgpt/mfa-2fa-recovery/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#mfa-letter-generator)** | 纯浏览器本地拼接发给 `help.openai.com` 的双语 / 英文 / 中文工单，支持一键复制主题行与 `.txt` 备份，自动拦截误粘贴的完整卡号与 CVV |
 
 ---
@@ -30,7 +32,7 @@
 | 第一次买 AI 会员，不知道 ChatGPT、Claude、Gemini 选哪家 | [30 秒看懂三家怎么选](https://aipayguide.com/guides/choose-ai/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 对比三家 $20–$500 档位额度值不值、加速模式怎么扣额 | [三大 AI 订阅额度与倍率速查（2026.12）](https://aipayguide.com/guides/ai-quota-benchmark/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 刚更的 GPT-6.3 Astra 强在哪、额度和 Fast/Ultrafast 怎么用省钱 | [GPT-6.3 Astra 上手与额度实测](https://aipayguide.com/chatgpt/gpt-6-3-astra-guide/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
-| 刚开好 ChatGPT，第一周怎么用 Projects、文档表格和分析 | [ChatGPT 新手入门与开通后第一周](https://aipayguide.com/chatgpt/beginner-and-first-week/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| ChatGPT 官方注册（Google/Apple）、Win/Mac 客户端下载与第一周上手 | [ChatGPT 官方注册、客户端下载与新手入门](https://aipayguide.com/chatgpt/beginner-and-first-week/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 用 Gemini 和 Claude 读长 PDF、写长文、搭省心工作流 | [Gemini + Claude 长文档与高效工作流](https://aipayguide.com/guides/gemini-claude-docs-workflow/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 
 ---
@@ -63,14 +65,15 @@
 | 遇到什么情况 | 直接看这篇 |
 | :--- | :--- |
 | 给自己账号开 Plus / Pro（含演示视频） | [ChatGPT 充值完整指南](https://aipayguide.com/chatgpt/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
-| 支付宝 / Pockyt Shop 美区苹果礼品卡买不到、Apple Pay 双币卡账单地址拒付或砍单 | [苹果礼品卡断供替代与双币卡 5 大踩坑解法](https://aipayguide.com/guides/apple-gift-card-outage/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| 支付宝 / Pockyt Shop 美区苹果礼品卡补货中/缺货、Apple Pay 双币卡拒付或砍单 | [Pockyt Shop 苹果礼品卡缺货 3 条替代方案与双币卡排坑](https://aipayguide.com/guides/apple-gift-card-outage/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 不确定当前账号能不能充（苹果 72h 宽限期 / 菲区规则） | [30 秒账号可开通自检器](https://aipayguide.com/chatgpt/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#eligibility-checker) |
-| Session 返回 `{}`、粘贴报错，或一直提示 Session 失效 | [Session 排错、2FA 开启图文与离线预检器](https://aipayguide.com/guides/chatgpt-session/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| `chatgpt.com/api/auth/session` 是什么、发给代充安全吗、返回 `{}` 或一直失效 | [Session 安全边界、获取步骤与 2FA 重登指南](https://aipayguide.com/guides/chatgpt-session/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 换手机或忘了验证器，OpenAI 2FA / MFA 登不上去 | [2FA / MFA 丢失申诉指南 + 纯本地双语申诉信生成器](https://aipayguide.com/chatgpt/mfa-2fa-recovery/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#mfa-letter-generator) |
 | 已经扣款但账号仍显示免费版、登录报 `Oops!` 或历史记录不见 | [已扣款仍显示免费版与登录排错](https://aipayguide.com/chatgpt/login-and-app-errors/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 绑卡提示 `Your card has been declined` / 无法验证支付方式 | [Stripe 绑卡拒付原因与替代方案](https://aipayguide.com/chatgpt/payment-declined/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 回复突然变笨降智、`Something went wrong`、人机验证死循环 | [降智与常见访问报错修复](https://aipayguide.com/chatgpt/network-and-access-errors/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
-| Codex 桌面版 / CLI 反复 `Reconnecting 1/5` 或提示 `Selected model is at capacity` | [Codex 一键修复提示词（Reconnecting 1/5 + 模型满载自动重试）](https://aipayguide.com/chatgpt/codex-cli-setup/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| Codex Cloud 报 `403` / `404`、`not authorized to access this cloud environment` / gRPC 7 | [Codex Cloud 403/404 排查诊断器与 3 套官方工单模板](https://aipayguide.com/chatgpt/codex-cloud-403-404/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| Codex 桌面版 / CLI 反复 `Reconnecting 1/5～5/5` 或提示 `Selected model is at capacity` | [Codex 一键修复提示词（Reconnecting 1/5 + 模型满载自动重试）](https://aipayguide.com/chatgpt/codex-cli-setup/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | Codex 登录要求验证手机号（`Verify your phone number`） | [Codex 美国 `+1` 接码步骤](https://aipayguide.com/guides/codex-sms/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | Plus 和 Pro 怎么选、菲区 Plus 直升 Pro 退差价 | [Plus vs Pro 对比与退差价说明](https://aipayguide.com/guides/plus-vs-pro/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | 核对优惠码 `JY63M4` 是否生效、防封规则与 5% 税点开票 | [优惠码排查](https://aipayguide.com/guides/prodclub-code/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) · [安全、售后与开票说明](https://aipayguide.com/guides/safety-and-faq/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
@@ -90,7 +93,7 @@
 | 遇到什么情况 | 直接看这篇 |
 | :--- | :--- |
 | 开通 Gemini Pro / Ultra 5x / 20x（支付宝 / USDT + 4 步清理资料） | [Gemini Pro / Ultra 充值完整指南](https://aipayguide.com/gemini/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
-| Gemini / Antigravity 提示「所在地区不受支持」、Chrome 国家锁 | [地区不受支持排查与 Google 账号改区](https://aipayguide.com/gemini/region-not-supported/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
+| Gemini / Antigravity 提示「所在地区不受支持 / 报错 1060」、Chrome 国家锁 | [地区不受支持（1060）排查与 Google 账号改区](https://aipayguide.com/gemini/region-not-supported/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | Google AI Pro 订阅锁区、SheerID 学生认证失败、家庭组冲突 | [AI Pro 订阅与 SheerID / 家庭组排查](https://aipayguide.com/gemini/ai-pro-and-student-guide/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | AI Studio / Gemini CLI 报 `403`、OAuth 冲突、终端不走代理 | [AI Studio 与 Gemini CLI 排错](https://aipayguide.com/gemini/gemini-cli-and-ai-studio/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
 | Gemini API / CLI / Antigravity 报 `429 RESOURCE_EXHAUSTED` | [429 限流、GCP 绑错项目与假 429 排查](https://aipayguide.com/gemini/quota-429-resource-exhausted/?utm_source=github&utm_medium=referral&utm_campaign=public_guide) |
