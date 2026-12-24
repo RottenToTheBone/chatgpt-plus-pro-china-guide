@@ -46,7 +46,7 @@
 | **海外实体信用卡** | 有香港 / 美国等外币卡 | Plus / Pro | 仅英文收据 | 已有外币卡直接官网绑卡最省事 |
 | **美区 Apple 礼品卡** | 美区 Apple ID + iOS 设备 | 仅建议 Plus | 不支持 | 2026 年 12 月起苹果暂停 B2B 渠道，支付宝/微信 Pockyt Shop 普遍缺货下架（[看断供替代方案](https://aipayguide.com/guides/apple-gift-card-outage/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)）；别碰闲鱼高溢价或低价黑卡；到期有 **72 小时宽限期** |
 | **第三方虚拟信用卡** | KYC + 开卡费 + 3–5% 损耗 | 不稳定 | 不支持 | Stripe 拒付率高，卡段和平台变动频 |
-| **ProdClub 自有号直充** | 支付宝 / USDT，约 2 分钟 | **Plus / Pro（10x·20x·50x）** | **支付宝带标支持（+5% 税点）** | 直充本人号、不交密码，仅在订单页提交一次 Session；USDT 支持 BEP20 / Polygon / TRC20，免费号选智利区更划算，已有菲区 Plus 升 Pro 须选菲区，暂不支持开票 |
+| **ProdClub 自有号直充** | 支付宝 / USDT，约 2 分钟 | **Plus / Pro（官方 Pro 100·200·500，渠道常标 10x·20x·50x）** | **支付宝带标支持（+5% 税点）** | 直充本人号、不交密码，具体凭证边界与风控说明见主站指南；USDT 支持 BEP20 / Polygon / TRC20，免费号选智利区更划算，已有菲区 Plus 升 Pro 须选菲区，暂不支持开票 |
 
 - 看 6 步图文、30 秒账号自检器和开通演示视频：[ChatGPT 充值完整指南](https://aipayguide.com/chatgpt/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
 - 对比「自有号直充 vs 成品号 vs 合租号」区别：[4 种国内充值方式对比](https://aipayguide.com/guides/recharge-comparison/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
@@ -55,6 +55,17 @@
 
 - 目前已支持 **Gemini Pro、Ultra 5x、Ultra 20x** 三档，走**美区正规信用卡原价直充**，现已同时支持**支付宝**与 **USDT（BEP20 / Polygon / TRC20）** 结算（USDT 暂不支持开票，实付金额与开票/售后条款以平台下单页为准），可以避开市面上便宜 7–8 折的 iOS 黑卡礼品卡和一次性弃子 Apple ID 掉订阅风险。
 - 下单前需使用无生效订阅的个人 Gmail，并先清理旧付款资料与验证偏好 → [Gemini 充值指南与 4 步准备教程](https://aipayguide.com/gemini/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)（附 [为什么选美区信用卡原价](https://aipayguide.com/gemini/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#why-us-card)）
+
+---
+
+## 高频支付与续费排错速查卡（仓库内独立 Markdown）
+
+下面 4 篇为无价格、无推广参数的纯排错速查卡，适合在仓库内直接定位第一步排查动作；如需完整图文截图、自检工具或工单生成器，可点击文内链接进入 `aipayguide.com` 对应专题页：
+
+- [ChatGPT 绑卡提示 `Your card has been declined` / 无法验证支付方式怎么排查？](./docs/chatgpt-card-declined.md)
+- [ChatGPT 已扣款但网页和 App 仍显示免费版怎么排查？](./docs/chatgpt-paid-but-free.md)
+- [ChatGPT 会员自动续费失败或从 App Store 改换续费渠道怎么处理？](./docs/chatgpt-renewal-failed.md)
+- [ChatGPT 取消订阅、重复扣款退款与不同渠道售后归属怎么查？](./docs/chatgpt-cancel-refund.md)
 
 ---
 
@@ -107,17 +118,14 @@
 
 ---
 
-## ChatGPT 自有号直充大概分 6 步
+## 开通前自检与完整图文指南
 
-1. **确认账号状态**：需要个人独立账号（非 Team/企业号），且不在苹果内购 72 小时宽限期内。
-2. **选好档位**：打开 [ProdClub 下单页](https://prodclub.ai/r/JY63M4)，看清质保天数和开票标记，选 Plus 或 Pro。
-3. **留常用邮箱**：用于接收订单号、后续售后和电子发票。
-4. **付款**：要开票就选带标报价走**支付宝**（+5% 税点）；不开票可以走 **USDT**（免费号选智利区更省钱，菲区 Plus 升 Pro 选菲区）。
-5. **提交 Session**：同一浏览器先登录 ChatGPT，打开 `https://chatgpt.com/api/auth/session`，全选复制整段 JSON 填进订单页（不用给密码）。如果反复提示 Session 失效，先换干净节点、开启 2FA 再用 Chrome 无痕窗口重登获取。
-6. **等 1–2 分钟生效**：刷新 ChatGPT 看到会员标识出来就完成了，顺手在设置里点一下「退出其他设备」。
+如需给本人个人账号开通或续费（含账号可开通 30 秒自检、苹果 72 小时宽限期排查、安全风险披露与完整流程演示视频），请直接前往主站专题页查阅，不在此处展开敏感登录凭证操作细节：
 
-光看文字不太直观的话，站内有完整录屏演示：[看 ProdClub 开通演示视频](https://aipayguide.com/chatgpt/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#video-demo)。
+- **ChatGPT 开通与 4K 录屏演示**：[ChatGPT 充值完整指南（含自检器与演示视频）](https://aipayguide.com/chatgpt/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
+- **凭证安全边界与风险说明**：[ChatGPT Session 安全边界与 2FA 重登指南](https://aipayguide.com/guides/chatgpt-session/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
+- **Gemini 开通与 4 步准备**：[Gemini Pro / Ultra 充值完整指南](https://aipayguide.com/gemini/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
 
 ---
 
-> 透明披露：本站与 OpenAI 无官方隶属关系，实付金额与售后条款以平台下单页实时展示为准。
+> 透明披露：本站与 OpenAI、Anthropic、Google 无官方隶属关系，实付金额与售后条款以对应平台订单页实时展示为准。
