@@ -18,10 +18,18 @@
 
 | 工具 | 能帮你干什么 |
 | :--- | :--- |
-| **[2026 AI 年度账单 + 眼镜猫人格海报 & `.ics` 续费日历](https://aipayguide.com/tools/ai-bill-2026/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)** | 勾选今年订过的 AI 会员（支持 USD/CNY 混填与自动参考汇率），10 秒算出年度总账与吃灰浪费；自带 **6 档眼镜猫人格插画**、**3 套 3:4 高清海报**（默认严格脱敏不漏金额）、「砍一刀」省钱模拟及提前 3 天 `.ics` 续费日历导出 |
-| **[30 秒 AI 订阅体检与劝退器（独立工具页）](https://aipayguide.com/tools/subscription-checkup/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)** | 回答 5 题直接给出「适合开通 / 暂缓核对 / 不建议花钱劝退 / 已有权益先排查」四档结论，轻度体验或刚遇到登录报错先帮省钱 |
-| **[AI 额度与加速消耗计算器（纯本地离线）](https://aipayguide.com/guides/ai-quota-benchmark/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#quota-calc)** | 按 ChatGPT / Gemini / Claude 2×–8× 加速倍率正反向算清剩余工作量与预算内可选档位，含 2026.12 全线套餐倍率速查 |
-| **[OpenAI 2FA / MFA 中英双语申诉信生成器](https://aipayguide.com/chatgpt/mfa-2fa-recovery/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#mfa-letter-generator)** | 纯浏览器本地拼接发给 `help.openai.com` 的双语 / 英文 / 中文工单，支持一键复制主题行与 `.txt` 备份，自动拦截误粘贴的完整卡号与 CVV |
+| **[2026 AI 年度账单 + 眼镜猫人格海报 & `.ics` 续费日历](https://aipayguide.com/tools/ai-bill-2026/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)** | 支持批量添加常见 AI 套餐、快捷切换使用频率、USD/CNY 混合换算与低频订阅不续试算；内置 **6 种眼镜猫人格**与 **翡翠 / 小票 / 画报 3 款 3:4 高清海报**（默认隐藏金额和自定义名称，个人账单明细仅留本页内存不上传），支持高清 PNG 导出、一键复制社媒文案与 `.ics` 续费日历 |
+| **[30 秒 AI 订阅体检（逐题向导）](https://aipayguide.com/tools/subscription-checkup/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)** | 逐题回答并支持异常情况提前分流与回改答案，直接给出「适合开通 / 暂缓核对 / 不建议花钱 / 已有权益先排查」结论，仅在用户主动点击时于本机保存结论徽章 |
+| **[AI 额度与加速消耗计算器（三合一）](https://aipayguide.com/guides/ai-quota-benchmark/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#quota-calc)** | 整合正向算工作量、反推最高加速占比与按月预算选档，覆盖 ChatGPT / Gemini / Claude 2×–8× 加速倍率与 2026.12 全线套餐速查 |
+| **[OpenAI 2FA / MFA 中英双语申诉信生成器](https://aipayguide.com/chatgpt/mfa-2fa-recovery/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#mfa-letter-generator)** | 按支付渠道动态展示所需字段并隔离不同渠道数据，实时预览中英双语工单、一键定位缺项、复制主题与下载 `.txt` 草稿，全程离线不上传 |
+
+<p align="center">
+  <a href="https://aipayguide.com/tools/ai-bill-2026/?utm_source=github&utm_medium=referral&utm_campaign=public_guide">
+    <img src="./assets/bill-sample.webp" alt="2026 AI 年度账单海报示例（翡翠风 · 默认隐藏金额）" width="290" />
+  </a>
+  <br />
+  <sub>2026 AI 年度账单海报示例（默认隐藏金额与自定义名称） · <a href="https://aipayguide.com/tools/ai-bill-2026/?utm_source=github&utm_medium=referral&utm_campaign=public_guide">免登录在线生成你的专属海报 →</a></sub>
+</p>
 
 ---
 
@@ -51,10 +59,10 @@
 - 看 6 步图文、30 秒账号自检器和开通演示视频：[ChatGPT 充值完整指南](https://aipayguide.com/chatgpt/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
 - 对比「自有号直充 vs 成品号 vs 合租号」区别：[4 种国内充值方式对比](https://aipayguide.com/guides/recharge-comparison/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)
 
-### Gemini Pro / Ultra 开通说明（新增支付宝支持）
+### Gemini Pro / Ultra 开通说明
 
-- 目前已支持 **Gemini Pro、Ultra 5x、Ultra 20x** 三档，走**美区正规信用卡原价直充**，现已同时支持**支付宝**与 **USDT（BEP20 / Polygon / TRC20）** 结算（USDT 暂不支持开票，实付金额与开票/售后条款以平台下单页为准），可以避开市面上便宜 7–8 折的 iOS 黑卡礼品卡和一次性弃子 Apple ID 掉订阅风险。
-- 下单前需使用无生效订阅的个人 Gmail，并先清理旧付款资料与验证偏好 → [Gemini 充值指南与 4 步准备教程](https://aipayguide.com/gemini/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)（附 [为什么选美区信用卡原价](https://aipayguide.com/gemini/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#why-us-card)）
+- 支持 **Gemini Pro、Ultra 5x、Ultra 20x** 三档，采用**美区正规信用卡原价直充**，不依赖来源不明的低价礼品卡或一次性 Apple ID，可杜绝由这类支付渠道引发的订阅失效风险；同时支持**支付宝**与 **USDT（BEP20 / Polygon / TRC20）** 结算（USDT 暂不支持开票，实付金额与开票/售后条款以平台下单页为准）。
+- 下单前需使用无生效订阅的个人 Gmail，按 4 步清单核对地区、验证偏好并处理旧付款资料（纯新无消费账号确认空白即可，跳过删除与关闭操作） → [Gemini 充值指南与 4 步准备教程](https://aipayguide.com/gemini/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)（附 [为什么选美区信用卡原价](https://aipayguide.com/gemini/recharge/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#why-us-card)）
 
 ---
 
@@ -112,9 +120,10 @@
 
 ### 其他页面
 
+- [订阅与额度变更台账](https://aipayguide.com/news/?utm_source=github&utm_medium=referral&utm_campaign=public_guide#change-ledger)：持续追踪影响国内用户续费、套餐与额度的关键变动
 - [AI 热点雷达](https://aipayguide.com/news/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)：聚合 OpenAI / Claude / Gemini / Grok 近期更新与动态
-- [订阅与额度变更台账 RSS](https://aipayguide.com/changes.xml)：持续追踪影响国内用户续费与额度的重大变化
-- [更新日志](https://aipayguide.com/changelog/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)：记录充值通道变动与 Codex 额度重置时间
+- [订阅与额度变更台账 RSS](https://aipayguide.com/changes.xml)：订阅更新推送
+- [更新日志](https://aipayguide.com/changelog/?utm_source=github&utm_medium=referral&utm_campaign=public_guide)：记录充值通道历史变动与 Codex 额度重置时间
 
 ---
 
